@@ -1,0 +1,55 @@
+body{
+    background-color: bisque;
+}
+
+.regalo{
+    text-align: center;
+}
+
+/*imagen como boton*/
+
+.regaloBtn{
+    cursor:pointer;
+    border-radius: none;
+}
+/*efecto hover*/
+.regaloBtn img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    /*tomo la forma excata de ma imagen*/
+    clip-path: circle(50%);
+}
+/*Otra pagina web*/
+.ventana2{
+    background-color: black;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+.tusFotos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;        
+}
+
+.tusFotos img {
+  max-width: 90%;       /* margen para que no toque los bordes */
+  max-height: 90vh;     /* nunca será más alta que la ventana */
+}
+.conversaciones{
+    display: flex;
+    justify-content: center;
+    gap:20px
+}
+.conversaciones img{
+    width: 300px;
+    height: auto;
+}
+.ultima{
+    justify-content: center;
+}
+.ultima img{
+    width: 400px;
+    height: auto;
+}
